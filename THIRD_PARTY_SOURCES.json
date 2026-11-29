@@ -1,5 +1,5 @@
 {
-  "cargo_lock_sha256": "faa358a596eb7ef1872e958e4a8d693d38353aa33a1c4eb847be83b22765efcb",
+  "cargo_lock_sha256": "b00df54490b5e915822e43bbe3a940b8cf258bdeb013b7fcc04a44f3d83a46c9",
   "packages": [
     {
       "license": "0BSD OR MIT OR Apache-2.0",
@@ -725,9 +725,9 @@
     {
       "license": "MIT OR Apache-2.0",
       "name": "ipnet",
-      "sha256": "791930b43c0d5973160d90a8f3894509f2b273430f5c5c73b668636d0287c5c0",
-      "source": "https://crates.io/api/v1/crates/ipnet/2.12.2/download",
-      "version": "2.12.2"
+      "sha256": "007d6e6b91097094791302ccc6cd0588e0700ddac5c6829035bcd71eff4dc433",
+      "source": "https://crates.io/api/v1/crates/ipnet/2.12.3/download",
+      "version": "2.12.3"
     },
     {
       "license": "MIT OR Apache-2.0",

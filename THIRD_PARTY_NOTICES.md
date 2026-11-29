@@ -106,7 +106,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | image-webp | 0.2.4 | MIT OR Apache-2.0 |
 | indoc | 2.0.8 | MIT OR Apache-2.0 |
 | instability | 0.3.14 | MIT |
-| ipnet | 2.12.2 | MIT OR Apache-2.0 |
+| ipnet | 2.12.3 | MIT OR Apache-2.0 |
 | is_terminal_polyfill | 1.70.2 | MIT OR Apache-2.0 |
 | itertools | 0.14.0 | MIT OR Apache-2.0 |
 | itoa | 1.0.19 | MIT OR Apache-2.0 |
@@ -4390,7 +4390,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ### MIT License
 
 Used by:
-- ipnet 2.12.2
+- ipnet 2.12.3
 
 ```text
 Copyright 2017 Juniper Networks, Inc.
