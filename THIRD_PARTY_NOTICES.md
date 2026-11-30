@@ -287,7 +287,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | zerovec | 0.11.9 | Unicode-3.0 |
 | zerovec-derive | 0.11.7 | Unicode-3.0 |
 | zmij | 1.0.23 | MIT |
-| zune-core | 0.5.3 | MIT OR Apache-2.0 OR Zlib |
+| zune-core | 0.5.4 | MIT OR Apache-2.0 OR Zlib |
 | zune-jpeg | 0.5.15 | MIT OR Apache-2.0 OR Zlib |
 
 ## License texts
@@ -5210,7 +5210,7 @@ SOFTWARE.
 ### MIT License
 
 Used by:
-- zune-core 0.5.3
+- zune-core 0.5.4
 - zune-jpeg 0.5.15
 
 ```text

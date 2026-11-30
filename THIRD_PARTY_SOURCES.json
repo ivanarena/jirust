@@ -1,5 +1,5 @@
 {
-  "cargo_lock_sha256": "b00df54490b5e915822e43bbe3a940b8cf258bdeb013b7fcc04a44f3d83a46c9",
+  "cargo_lock_sha256": "07f5dfce2299a4408032ae0a3d109c02859743256161d2aa329b83d7a53491a1",
   "packages": [
     {
       "license": "0BSD OR MIT OR Apache-2.0",
@@ -2097,9 +2097,9 @@
     {
       "license": "MIT OR Apache-2.0 OR Zlib",
       "name": "zune-core",
-      "sha256": "d56377fd46368984a170bc5aac5567e52ca5da874caa60bea39fcbca78fb658b",
-      "source": "https://crates.io/api/v1/crates/zune-core/0.5.3/download",
-      "version": "0.5.3"
+      "sha256": "c1a65ee146f41cb456b005bc898af3ab1495ded4ee61ac3637103f40ccacac18",
+      "source": "https://crates.io/api/v1/crates/zune-core/0.5.4/download",
+      "version": "0.5.4"
     },
     {
       "license": "MIT OR Apache-2.0 OR Zlib",
