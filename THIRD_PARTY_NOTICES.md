@@ -84,7 +84,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | granit-parser | 1.3.0 | MIT OR Apache-2.0 |
 | hashbrown | 0.17.2 | MIT OR Apache-2.0 |
 | heck | 0.5.0 | MIT OR Apache-2.0 |
-| http | 1.5.0 | MIT OR Apache-2.0 |
+| http | 1.6.0 | MIT OR Apache-2.0 |
 | http-body | 1.1.0 | MIT |
 | http-body-util | 0.1.5 | MIT |
 | httparse | 1.10.1 | MIT OR Apache-2.0 |
@@ -261,11 +261,13 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | windows-implement | 0.58.0 | MIT OR Apache-2.0 |
 | windows-interface | 0.58.0 | MIT OR Apache-2.0 |
 | windows-link | 0.2.1 | MIT OR Apache-2.0 |
+| windows-link | 0.101.0 | MIT OR Apache-2.0 |
 | windows-result | 0.2.0 | MIT OR Apache-2.0 |
 | windows-strings | 0.1.0 | MIT OR Apache-2.0 |
 | windows-sys | 0.52.0 | MIT OR Apache-2.0 |
 | windows-sys | 0.59.0 | MIT OR Apache-2.0 |
 | windows-sys | 0.61.2 | MIT OR Apache-2.0 |
+| windows-sys | 0.101.0 | MIT OR Apache-2.0 |
 | windows-targets | 0.52.6 | MIT OR Apache-2.0 |
 | windows_aarch64_gnullvm | 0.52.6 | MIT OR Apache-2.0 |
 | windows_aarch64_msvc | 0.52.6 | MIT OR Apache-2.0 |
@@ -3237,7 +3239,7 @@ DEALINGS IN THE SOFTWARE.
 ### MIT License
 
 Used by:
-- http 1.5.0
+- http 1.6.0
 
 ```text
 Copyright (c) 2017 http-rs authors
@@ -5108,9 +5110,11 @@ Used by:
 - windows-core 0.58.0
 - windows-implement 0.58.0
 - windows-interface 0.58.0
+- windows-link 0.101.0
 - windows-link 0.2.1
 - windows-result 0.2.0
 - windows-strings 0.1.0
+- windows-sys 0.101.0
 - windows-sys 0.52.0
 - windows-sys 0.59.0
 - windows-sys 0.61.2
