@@ -12,11 +12,11 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | aho-corasick | 1.1.5 | Unlicense OR MIT |
 | allocator-api2 | 0.2.22 | MIT OR Apache-2.0 |
 | annotate-snippets | 0.12.18 | MIT OR Apache-2.0 |
-| anstream | 1.0.0 | MIT OR Apache-2.0 |
-| anstyle | 1.0.14 | MIT OR Apache-2.0 |
-| anstyle-parse | 1.0.0 | MIT OR Apache-2.0 |
-| anstyle-query | 1.1.5 | MIT OR Apache-2.0 |
-| anstyle-wincon | 3.0.11 | MIT OR Apache-2.0 |
+| anstream | 1.0.1 | MIT OR Apache-2.0 |
+| anstyle | 1.0.15 | MIT OR Apache-2.0 |
+| anstyle-parse | 1.0.1 | MIT OR Apache-2.0 |
+| anstyle-query | 1.1.6 | MIT OR Apache-2.0 |
+| anstyle-wincon | 3.0.12 | MIT OR Apache-2.0 |
 | anyhow | 1.0.105 | MIT OR Apache-2.0 |
 | arraydeque | 0.5.1 | MIT OR Apache-2.0 |
 | atomic-waker | 1.1.2 | Apache-2.0 OR MIT |
@@ -41,7 +41,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | clap_derive | 4.6.9 | MIT OR Apache-2.0 |
 | clap_lex | 1.1.2 | MIT OR Apache-2.0 |
 | color_quant | 1.1.0 | MIT |
-| colorchoice | 1.0.5 | MIT OR Apache-2.0 |
+| colorchoice | 1.0.6 | MIT OR Apache-2.0 |
 | compact_str | 0.9.1 | MIT |
 | convert_case | 0.10.0 | MIT |
 | core_detect | 1.0.0 | MIT OR Apache-2.0 |
@@ -103,7 +103,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | idna | 1.1.0 | MIT OR Apache-2.0 |
 | idna_adapter | 1.2.2 | Apache-2.0 OR MIT |
 | image | 0.25.10 | MIT OR Apache-2.0 |
-| image-webp | 0.2.4 | MIT OR Apache-2.0 |
+| image-webp | 0.2.5 | MIT OR Apache-2.0 |
 | indoc | 2.0.8 | MIT OR Apache-2.0 |
 | instability | 0.3.14 | MIT |
 | ipnet | 2.12.3 | MIT OR Apache-2.0 |
@@ -142,7 +142,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | parking_lot | 0.12.5 | MIT OR Apache-2.0 |
 | parking_lot_core | 0.9.12 | MIT OR Apache-2.0 |
 | percent-encoding | 2.3.2 | MIT OR Apache-2.0 |
-| pin-project-lite | 0.2.18 | Apache-2.0 OR MIT |
+| pin-project-lite | 0.2.19 | Apache-2.0 OR MIT |
 | png | 0.18.1 | MIT OR Apache-2.0 |
 | potential_utf | 0.1.6 | Unicode-3.0 |
 | ppv-lite86 | 0.2.21 | MIT OR Apache-2.0 |
@@ -177,7 +177,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | rustc_version | 0.4.1 | MIT OR Apache-2.0 |
 | rustix | 0.38.44 | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT |
 | rustix | 1.1.6 | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT |
-| rustls | 0.23.46 | Apache-2.0 OR ISC OR MIT |
+| rustls | 0.23.47 | Apache-2.0 OR ISC OR MIT |
 | rustls-pki-types | 1.16.0 | MIT OR Apache-2.0 |
 | rustls-webpki | 0.103.17 | ISC |
 | rustversion | 1.0.23 | MIT OR Apache-2.0 |
@@ -2939,7 +2939,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 - hyper-rustls 0.27.10
-- rustls 0.23.46
+- rustls 0.23.47
 
 ```text
 Copyright (c) 2016 Joseph Birr-Pixton <jpixton@gmail.com>
@@ -4269,16 +4269,16 @@ THE SOFTWARE.
 
 Used by:
 - annotate-snippets 0.12.18
-- anstream 1.0.0
-- anstyle-parse 1.0.0
-- anstyle-query 1.1.5
-- anstyle-wincon 3.0.11
-- anstyle 1.0.14
+- anstream 1.0.1
+- anstyle-parse 1.0.1
+- anstyle-query 1.1.6
+- anstyle-wincon 3.0.12
+- anstyle 1.0.15
 - clap 4.6.10
 - clap_builder 4.6.10
 - clap_derive 4.6.9
 - clap_lex 1.1.2
-- colorchoice 1.0.5
+- colorchoice 1.0.6
 - is_terminal_polyfill 1.70.2
 - once_cell_polyfill 1.70.2
 
@@ -5315,7 +5315,7 @@ SOFTWARE.
 
 Used by:
 - fdeflate 0.3.7
-- image-webp 0.2.4
+- image-webp 0.2.5
 - image 0.25.10
 
 ```text
@@ -5446,7 +5446,7 @@ Used by:
 - linux-raw-sys 0.12.1
 - linux-raw-sys 0.4.15
 - once_cell 1.21.4
-- pin-project-lite 0.2.18
+- pin-project-lite 0.2.19
 - proc-macro2 1.0.107
 - quote 1.0.47
 - ref-cast-impl 1.0.27
