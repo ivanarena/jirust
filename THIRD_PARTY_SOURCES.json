@@ -1,5 +1,5 @@
 {
-  "cargo_lock_sha256": "ce4e9ccda7b1d64521824d15d0ef8b32f96fed5d7c273dda33845717675159ec",
+  "cargo_lock_sha256": "9051ce7bc0ec3ab7dac295f1a5acc9ecdd900780169ae17938d76091b47b19df",
   "packages": [
     {
       "license": "0BSD OR MIT OR Apache-2.0",
@@ -1285,9 +1285,9 @@
     {
       "license": "Apache-2.0 OR ISC OR MIT",
       "name": "rustls",
-      "sha256": "4ac0e747c10d93d873fd4c50b26ef47ad92d1bfb48f6922003bb514070f6e88c",
-      "source": "https://crates.io/api/v1/crates/rustls/0.23.47/download",
-      "version": "0.23.47"
+      "sha256": "86c8de8f13bac4bb046743409c751e2343621c0293a805c143ede57c5c95c3f8",
+      "source": "https://crates.io/api/v1/crates/rustls/0.23.48/download",
+      "version": "0.23.48"
     },
     {
       "license": "MIT OR Apache-2.0",
