@@ -124,7 +124,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | lock_api | 0.4.14 | MIT OR Apache-2.0 |
 | log | 0.4.35 | MIT OR Apache-2.0 |
 | lru | 0.18.5 | MIT |
-| memchr | 2.8.3 | Unlicense OR MIT |
+| memchr | 2.8.4 | Unlicense OR MIT |
 | miniz_oxide | 0.8.9 | MIT OR Zlib OR Apache-2.0 |
 | miniz_oxide | 0.9.1 | MIT OR Zlib OR Apache-2.0 |
 | mio | 1.2.5 | MIT |
@@ -196,7 +196,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | shlex | 2.0.1 | MIT OR Apache-2.0 |
 | signal-hook | 0.3.18 | Apache-2.0 OR MIT |
 | signal-hook-mio | 0.2.5 | MIT OR Apache-2.0 |
-| signal-hook-registry | 1.4.8 | MIT OR Apache-2.0 |
+| signal-hook-registry | 1.4.9 | MIT OR Apache-2.0 |
 | simd-adler32 | 0.3.10 | MIT |
 | simdutf8 | 0.1.5 | MIT OR Apache-2.0 |
 | slab | 0.4.12 | MIT |
@@ -210,7 +210,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | subtle | 2.6.1 | BSD-3-Clause |
 | syn | 2.0.119 | MIT OR Apache-2.0 |
 | syn | 3.0.10 | MIT OR Apache-2.0 |
-| sync_wrapper | 1.0.2 | Apache-2.0 |
+| sync_wrapper | 1.0.3 | Apache-2.0 |
 | synstructure | 0.14.0 | MIT |
 | tap | 1.0.1 | MIT |
 | tempfile | 3.27.0 | MIT OR Apache-2.0 |
@@ -1210,7 +1210,7 @@ limitations under the License.
 
 Used by:
 - ryu 1.0.23
-- sync_wrapper 1.0.2
+- sync_wrapper 1.0.3
 
 ```text
 Apache License
@@ -3308,7 +3308,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 - signal-hook-mio 0.2.5
-- signal-hook-registry 1.4.8
+- signal-hook-registry 1.4.9
 - signal-hook 0.3.18
 
 ```text
@@ -5655,7 +5655,7 @@ Used by:
 - aho-corasick 1.1.5
 - byteorder-lite 0.1.0
 - encoding_rs_io 0.1.8
-- memchr 2.8.3
+- memchr 2.8.4
 
 ```text
 The MIT License (MIT)

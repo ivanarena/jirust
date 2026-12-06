@@ -1,5 +1,5 @@
 {
-  "cargo_lock_sha256": "14953a258bc1a32afe7e93ac8e465681818841e68a397eefd0b85f65f6d92c1d",
+  "cargo_lock_sha256": "8693ad92ec326e7b0189c1bcd1749ee72d7f6c8f980abbda1a438a80299b6eae",
   "packages": [
     {
       "license": "0BSD OR MIT OR Apache-2.0",
@@ -851,9 +851,9 @@
     {
       "license": "Unlicense OR MIT",
       "name": "memchr",
-      "sha256": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98",
-      "source": "https://crates.io/api/v1/crates/memchr/2.8.3/download",
-      "version": "2.8.3"
+      "sha256": "4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36",
+      "source": "https://crates.io/api/v1/crates/memchr/2.8.4/download",
+      "version": "2.8.4"
     },
     {
       "license": "MIT OR Zlib OR Apache-2.0",
@@ -1418,9 +1418,9 @@
     {
       "license": "MIT OR Apache-2.0",
       "name": "signal-hook-registry",
-      "sha256": "c4db69cba1110affc0e9f7bcd48bbf87b3f4fc7c61fc9155afd4c469eb3d6c1b",
-      "source": "https://crates.io/api/v1/crates/signal-hook-registry/1.4.8/download",
-      "version": "1.4.8"
+      "sha256": "e8688983a5d291cd2220e0f2823aa7b29a2c221ae7066b5815408ea3a3808a34",
+      "source": "https://crates.io/api/v1/crates/signal-hook-registry/1.4.9/download",
+      "version": "1.4.9"
     },
     {
       "license": "MIT",
@@ -1516,9 +1516,9 @@
     {
       "license": "Apache-2.0",
       "name": "sync_wrapper",
-      "sha256": "0bf256ce5efdfa370213c1dabab5935a12e49f2c58d15e9eac2870d3b4f27263",
-      "source": "https://crates.io/api/v1/crates/sync_wrapper/1.0.2/download",
-      "version": "1.0.2"
+      "sha256": "38e2e59f9899319b8392d162b49e5c1aa92bea310f46378de43eba6e47f5aebb",
+      "source": "https://crates.io/api/v1/crates/sync_wrapper/1.0.3/download",
+      "version": "1.0.3"
     },
     {
       "license": "MIT",
