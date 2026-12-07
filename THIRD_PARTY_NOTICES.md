@@ -79,7 +79,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | futures-util | 0.3.34 | MIT OR Apache-2.0 |
 | generic-array | 0.14.7 | MIT |
 | getrandom | 0.2.17 | MIT OR Apache-2.0 |
-| getrandom | 0.4.3 | MIT OR Apache-2.0 |
+| getrandom | 0.4.4 | MIT OR Apache-2.0 |
 | gif | 0.14.2 | MIT OR Apache-2.0 |
 | granit-parser | 1.3.0 | MIT OR Apache-2.0 |
 | hashbrown | 0.17.2 | MIT OR Apache-2.0 |
@@ -88,7 +88,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | http-body | 1.1.0 | MIT |
 | http-body-util | 0.1.5 | MIT |
 | httparse | 1.10.1 | MIT OR Apache-2.0 |
-| hyper | 1.13.0 | MIT |
+| hyper | 1.13.1 | MIT |
 | hyper-rustls | 0.27.10 | Apache-2.0 OR ISC OR MIT |
 | hyper-util | 0.1.21 | MIT |
 | icu_collections | 2.4.0 | Unicode-3.0 |
@@ -152,7 +152,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | quantette | 0.6.0 | MIT OR Apache-2.0 |
 | quick-error | 2.0.1 | MIT OR Apache-2.0 |
 | quote | 1.0.47 | MIT OR Apache-2.0 |
-| r-efi | 6.0.0 | MIT OR Apache-2.0 OR LGPL-2.1-or-later |
+| r-efi | 7.2.0 | MIT OR Apache-2.0 OR LGPL-2.1-or-later |
 | radium | 0.7.0 | MIT |
 | rand | 0.8.8 | MIT OR Apache-2.0 |
 | rand | 0.10.4 | MIT OR Apache-2.0 |
@@ -190,7 +190,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | serde-saphyr | 1.3.0 | MIT OR Apache-2.0 |
 | serde_core | 1.0.229 | MIT OR Apache-2.0 |
 | serde_derive | 1.0.229 | MIT OR Apache-2.0 |
-| serde_json | 1.0.154 | MIT OR Apache-2.0 |
+| serde_json | 1.0.157 | MIT OR Apache-2.0 |
 | serde_urlencoded | 0.7.1 | MIT OR Apache-2.0 |
 | sha2 | 0.10.9 | MIT OR Apache-2.0 |
 | shlex | 2.0.1 | MIT OR Apache-2.0 |
@@ -2483,7 +2483,7 @@ DEALINGS IN THE SOFTWARE.
 ### MIT License
 
 Used by:
-- hyper 1.13.0
+- hyper 1.13.1
 
 ```text
 Copyright (c) 2014-2026 Sean McArthur
@@ -3765,7 +3765,7 @@ DEALINGS IN THE SOFTWARE.
 ### MIT License
 
 Used by:
-- getrandom 0.4.3
+- getrandom 0.4.4
 
 ```text
 Copyright (c) 2018-2026 The rust-random Project Developers
@@ -5103,7 +5103,7 @@ Used by:
 - libm 0.2.16
 - palette_math 0.7.7
 - quantette 0.6.0
-- r-efi 6.0.0
+- r-efi 7.2.0
 - vsimd 0.8.0
 - winapi-i686-pc-windows-gnu 0.4.0
 - winapi-x86_64-pc-windows-gnu 0.4.0
@@ -5459,7 +5459,7 @@ Used by:
 - serde 1.0.229
 - serde_core 1.0.229
 - serde_derive 1.0.229
-- serde_json 1.0.154
+- serde_json 1.0.157
 - syn 2.0.119
 - syn 3.0.10
 - thiserror-impl 1.0.69

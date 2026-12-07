@@ -1,5 +1,5 @@
 {
-  "cargo_lock_sha256": "8693ad92ec326e7b0189c1bcd1749ee72d7f6c8f980abbda1a438a80299b6eae",
+  "cargo_lock_sha256": "45536274aea91553437ea65ab551e9833496bda506f515c529ee20f7afc2fa2d",
   "packages": [
     {
       "license": "0BSD OR MIT OR Apache-2.0",
@@ -536,9 +536,9 @@
     {
       "license": "MIT OR Apache-2.0",
       "name": "getrandom",
-      "sha256": "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099",
-      "source": "https://crates.io/api/v1/crates/getrandom/0.4.3/download",
-      "version": "0.4.3"
+      "sha256": "5f75376cdd048a779756122d303fbc591883b726d51683b0d6f681990d188f3f",
+      "source": "https://crates.io/api/v1/crates/getrandom/0.4.4/download",
+      "version": "0.4.4"
     },
     {
       "license": "MIT OR Apache-2.0",
@@ -599,9 +599,9 @@
     {
       "license": "MIT",
       "name": "hyper",
-      "sha256": "229c6ff5584df4c6becbfe00567128bac768c8cd32ebc8a8366bd81ed072e8f3",
-      "source": "https://crates.io/api/v1/crates/hyper/1.13.0/download",
-      "version": "1.13.0"
+      "sha256": "0b4103e2402359816f712c8d94e2258d6a1af36030e67bdec27448b22526eb0c",
+      "source": "https://crates.io/api/v1/crates/hyper/1.13.1/download",
+      "version": "1.13.1"
     },
     {
       "license": "Apache-2.0 OR ISC OR MIT",
@@ -1096,9 +1096,9 @@
     {
       "license": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
       "name": "r-efi",
-      "sha256": "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf",
-      "source": "https://crates.io/api/v1/crates/r-efi/6.0.0/download",
-      "version": "6.0.0"
+      "sha256": "985ede7b27e96936c369ba18787c9178af0ef38d130792fc88e936242a7071c4",
+      "source": "https://crates.io/api/v1/crates/r-efi/7.2.0/download",
+      "version": "7.2.0"
     },
     {
       "license": "MIT",
@@ -1376,9 +1376,9 @@
     {
       "license": "MIT OR Apache-2.0",
       "name": "serde_json",
-      "sha256": "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6",
-      "source": "https://crates.io/api/v1/crates/serde_json/1.0.154/download",
-      "version": "1.0.154"
+      "sha256": "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc",
+      "source": "https://crates.io/api/v1/crates/serde_json/1.0.157/download",
+      "version": "1.0.157"
     },
     {
       "license": "MIT/Apache-2.0",
