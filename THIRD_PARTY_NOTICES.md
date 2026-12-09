@@ -232,7 +232,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | typenum | 1.20.1 | MIT OR Apache-2.0 |
 | unicase | 2.10.0 | MIT OR Apache-2.0 |
 | unicode-ident | 1.0.27 | (MIT OR Apache-2.0) AND Unicode-3.0 |
-| unicode-segmentation | 1.13.3 | MIT OR Apache-2.0 |
+| unicode-segmentation | 1.14.0 | MIT OR Apache-2.0 |
 | unicode-truncate | 2.0.1 | MIT OR Apache-2.0 |
 | unicode-width | 0.2.3 | MIT OR Apache-2.0 |
 | untrusted | 0.9.0 | ISC |
@@ -2644,7 +2644,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 - heck 0.5.0
-- unicode-segmentation 1.13.3
+- unicode-segmentation 1.14.0
 - unicode-width 0.2.3
 
 ```text

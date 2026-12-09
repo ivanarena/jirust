@@ -1,5 +1,5 @@
 {
-  "cargo_lock_sha256": "257d0ba4d72906ea29ac926cbcb10745cdea4f5e887d14b5ac23418256ee7626",
+  "cargo_lock_sha256": "5ae5f60958d6d51576454bc8e509c94ee1f4385140c53a1207d017902fff0e2a",
   "packages": [
     {
       "license": "0BSD OR MIT OR Apache-2.0",
@@ -1691,9 +1691,9 @@
     {
       "license": "MIT OR Apache-2.0",
       "name": "unicode-segmentation",
-      "sha256": "c6f5d3c3b1bf09027a88a6bc961fc00497d651009560b5463668dc81b0fa87a8",
-      "source": "https://crates.io/api/v1/crates/unicode-segmentation/1.13.3/download",
-      "version": "1.13.3"
+      "sha256": "8d309bcbf7a8c8c9b320728bfe9b8c49c0f177e26fd5bff47528db4cb7df8ddc",
+      "source": "https://crates.io/api/v1/crates/unicode-segmentation/1.14.0/download",
+      "version": "1.14.0"
     },
     {
       "license": "MIT OR Apache-2.0",
