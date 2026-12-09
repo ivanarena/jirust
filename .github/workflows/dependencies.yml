@@ -2,7 +2,7 @@ name: Refresh dependencies
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 5 * * *'
+    - cron: '17 5 * * 1'
 # This workflow only proposes changes; it never merges or publishes releases.
 permissions:
   contents: read
@@ -78,5 +78,5 @@ jobs:
           if [[ -z "$pr" ]]; then
             gh pr create --base "$BASE_BRANCH" --head "$branch" \
               --title 'Refresh compatible dependencies and third-party inventories' \
-              --body 'Daily compatible Cargo updates, including transitive dependencies, with regenerated license notices and source inventory. Full Check CI is explicitly dispatched for this branch. Review and merge manually; security and minimum-Rust checks remain required.'
+              --body 'Weekly compatible Cargo updates, including transitive dependencies, with regenerated license notices and source inventory. Full Check CI is explicitly dispatched for this branch. Review and merge manually; security and minimum-Rust checks remain required.'
           fi

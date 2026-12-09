@@ -3,8 +3,8 @@ on:
   push:
   pull_request:
   workflow_dispatch:
-  schedule:
-    - cron: '17 6 * * 1'
+# No schedule: the weekly dependency refresh dispatches this workflow on its
+# branch, so new advisories surface there instead of failing main.
 permissions:
   contents: read
 jobs:
