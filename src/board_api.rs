@@ -684,9 +684,11 @@ fn membership_query(model: &Value, plan: &Value, base: &str) -> Result<BoardMemb
             && model["backlogStrategy"].as_str() == Some("ISSUE_LIST"),
         "Unsupported Board strategy; exact issue-list membership is required"
     );
+    // Jira Cloud stopped sending `isTruncated`; `isIssueLimitExceeded` remains
+    // the authoritative limit marker. A present marker must still be `false`.
+    let truncated = plan.get("isTruncated").map_or(Some(false), Value::as_bool);
     ensure!(
-        plan["isTruncated"].as_bool() == Some(false)
-            && plan["isIssueLimitExceeded"].as_bool() == Some(false),
+        truncated == Some(false) && plan["isIssueLimitExceeded"].as_bool() == Some(false),
         "Board membership response is truncated"
     );
     ensure!(
@@ -944,6 +946,20 @@ mod tests {
         let mut bad = plan.clone();
         bad["isTruncated"] = json!(true);
         assert!(membership_query(&model, &bad, "project = DEV").is_err());
+        bad["isTruncated"] = json!(null);
+        assert!(membership_query(&model, &bad, "project = DEV").is_err());
+        // Current Jira Cloud omits `isTruncated`; the limit marker still decides.
+        let mut current = plan.clone();
+        current.as_object_mut().unwrap().remove("isTruncated");
+        let membership = membership_query(&model, &current, "project = DEV").unwrap();
+        assert_eq!(membership.query.as_deref(), Some(q.as_str()));
+        current["isIssueLimitExceeded"] = json!(true);
+        assert!(membership_query(&model, &current, "project = DEV").is_err());
+        current
+            .as_object_mut()
+            .unwrap()
+            .remove("isIssueLimitExceeded");
+        assert!(membership_query(&model, &current, "project = DEV").is_err());
         let mut bad = model.clone();
         bad["oldDoneIssuesCutoff"] = json!("-7d OR assignee IS EMPTY");
         assert!(membership_query(&bad, &plan, "project = DEV").is_err());
