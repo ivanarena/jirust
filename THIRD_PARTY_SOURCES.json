@@ -1,5 +1,5 @@
 {
-  "cargo_lock_sha256": "5ae5f60958d6d51576454bc8e509c94ee1f4385140c53a1207d017902fff0e2a",
+  "cargo_lock_sha256": "6e8910180694c1d0e96ca75a4b99d635d5e45865c03c4eb0b37122fcac402fd7",
   "packages": [
     {
       "license": "0BSD OR MIT OR Apache-2.0",
@@ -95,9 +95,9 @@
     {
       "license": "Apache-2.0 OR MIT",
       "name": "autocfg",
-      "sha256": "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53",
-      "source": "https://crates.io/api/v1/crates/autocfg/1.5.1/download",
-      "version": "1.5.1"
+      "sha256": "107d767ae7f210ff0fc54d5c3a5b82d419af40bac5d038cc0a8a85c1c9720d0c",
+      "source": "https://crates.io/api/v1/crates/autocfg/1.5.2/download",
+      "version": "1.5.2"
     },
     {
       "license": "MIT OR Apache-2.0",
@@ -193,9 +193,9 @@
     {
       "license": "MIT OR Apache-2.0",
       "name": "cc",
-      "sha256": "53b4e5299ae8fd0d9e848f3efafd5b4feed729b8c731df9d62375cb1efdc3f4e",
-      "source": "https://crates.io/api/v1/crates/cc/1.13.0/download",
-      "version": "1.13.0"
+      "sha256": "e2c83b047f9bcb5587644e37662f4d130495e397921920a78a9f7508bb9f9fc9",
+      "source": "https://crates.io/api/v1/crates/cc/1.14.0/download",
+      "version": "1.14.0"
     },
     {
       "license": "MIT OR Apache-2.0",
@@ -291,9 +291,9 @@
     {
       "license": "MIT OR Apache-2.0",
       "name": "cpufeatures",
-      "sha256": "5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566",
-      "source": "https://crates.io/api/v1/crates/cpufeatures/0.3.1/download",
-      "version": "0.3.1"
+      "sha256": "792875f53bfca91efff5671af88fdc4e2522c9f2252002f23045316c3aaaba4f",
+      "source": "https://crates.io/api/v1/crates/cpufeatures/0.3.2/download",
+      "version": "0.3.2"
     },
     {
       "license": "MIT OR Apache-2.0",
@@ -459,9 +459,9 @@
     {
       "license": "MIT OR Apache-2.0",
       "name": "find-msvc-tools",
-      "sha256": "f35b0b9b788e7109a8eb0607f5c8a13495edee3ef8e246f60f0664a7cd25b277",
-      "source": "https://crates.io/api/v1/crates/find-msvc-tools/0.1.17/download",
-      "version": "0.1.17"
+      "sha256": "4bdf85a5bc8b49a7a104626cda0d7687a65acf630529b5486b88f92a0d1160c1",
+      "source": "https://crates.io/api/v1/crates/find-msvc-tools/0.1.18/download",
+      "version": "0.1.18"
     },
     {
       "license": "MIT OR Apache-2.0",
@@ -613,9 +613,9 @@
     {
       "license": "MIT",
       "name": "hyper-util",
-      "sha256": "ddc03d96684f9226b8a787cdb71488417b53ab5ea8fdb1dac946cb9431cc8bff",
-      "source": "https://crates.io/api/v1/crates/hyper-util/0.1.21/download",
-      "version": "0.1.21"
+      "sha256": "94af64f0498600fb68aac31ebe9a148489f3f12b989fc22072be2b82368e268a",
+      "source": "https://crates.io/api/v1/crates/hyper-util/0.1.22/download",
+      "version": "0.1.22"
     },
     {
       "license": "Unicode-3.0",
@@ -872,16 +872,16 @@
     {
       "license": "MIT",
       "name": "mio",
-      "sha256": "20521a903f02b0a573cd6840e9d0a5a0cc043d361fe924092cd70f8556cc9c4a",
-      "source": "https://crates.io/api/v1/crates/mio/1.2.5/download",
-      "version": "1.2.5"
+      "sha256": "2cdc282e00476816b4c0672d24e3cbf09caf9fef4916d8910fd9ffcefaebdc0b",
+      "source": "https://crates.io/api/v1/crates/mio/1.2.6/download",
+      "version": "1.2.6"
     },
     {
       "license": "BSD-3-Clause OR Apache-2.0",
       "name": "moxcms",
-      "sha256": "bb85c154ba489f01b25c0d36ae69a87e4a1c73a72631fc6c0eb6dde34a73e44b",
-      "source": "https://crates.io/api/v1/crates/moxcms/0.8.1/download",
-      "version": "0.8.1"
+      "sha256": "c43bc72de2af4ccf9054523f29f90a5d5358c7fa55b10cbed92de2208ba71191",
+      "source": "https://crates.io/api/v1/crates/moxcms/0.8.2/download",
+      "version": "0.8.2"
     },
     {
       "license": "Apache-2.0 OR MIT",
@@ -1047,9 +1047,9 @@
     {
       "license": "BSD-3-Clause OR Apache-2.0",
       "name": "pxfm",
-      "sha256": "d55d956fa96f5ec02be2e13af0e20391a5aa83d6a074e3ad368959d0fab299ea",
-      "source": "https://crates.io/api/v1/crates/pxfm/0.1.30/download",
-      "version": "0.1.30"
+      "sha256": "9d5207175643fe365c695fd1305b42d6092df342c55a9e9468fed7f65b6ad54f",
+      "source": "https://crates.io/api/v1/crates/pxfm/0.2.2/download",
+      "version": "0.2.2"
     },
     {
       "license": "MIT OR Apache-2.0",
@@ -1110,9 +1110,9 @@
     {
       "license": "MIT OR Apache-2.0",
       "name": "rand",
-      "sha256": "8f6fa277c67e6ea590466f04c3fe82cb509f0864fe470643e5570de9514a9b11",
-      "source": "https://crates.io/api/v1/crates/rand/0.10.4/download",
-      "version": "0.10.4"
+      "sha256": "c3c39e495a89562f371647a166266ac5e2e5e1734a9961edbf41222eab2697d7",
+      "source": "https://crates.io/api/v1/crates/rand/0.10.5/download",
+      "version": "0.10.5"
     },
     {
       "license": "MIT OR Apache-2.0",
@@ -1285,9 +1285,9 @@
     {
       "license": "Apache-2.0 OR ISC OR MIT",
       "name": "rustls",
-      "sha256": "86c8de8f13bac4bb046743409c751e2343621c0293a805c143ede57c5c95c3f8",
-      "source": "https://crates.io/api/v1/crates/rustls/0.23.48/download",
-      "version": "0.23.48"
+      "sha256": "4f50569e424c72a5b49c9f321ca3ecde65f8eb362d4e4c97d651575eb6bec11f",
+      "source": "https://crates.io/api/v1/crates/rustls/0.23.49/download",
+      "version": "0.23.49"
     },
     {
       "license": "MIT OR Apache-2.0",
@@ -1316,13 +1316,6 @@
       "sha256": "9774ba4a74de5f7b1c1451ed6cd5285a32eddb5cccb8cc655a4e50009e06477f",
       "source": "https://crates.io/api/v1/crates/ryu/1.0.23/download",
       "version": "1.0.23"
-    },
-    {
-      "license": "Zlib OR Apache-2.0 OR MIT",
-      "name": "safe_arch",
-      "sha256": "42c6efa15875e6ecb39ca61fb0b0c1a40b84fac5a5ffe71eef7d1000c8eb3f5f",
-      "source": "https://crates.io/api/v1/crates/safe_arch/1.2.0/download",
-      "version": "1.2.0"
     },
     {
       "license": "MIT OR Apache-2.0",
@@ -1453,9 +1446,9 @@
     {
       "license": "MIT OR Apache-2.0",
       "name": "socket2",
-      "sha256": "c3d1e2c7f27f8d4cb10542a02c49005dbd6e93095799d6f3be745fae9f8fedd4",
-      "source": "https://crates.io/api/v1/crates/socket2/0.6.5/download",
-      "version": "0.6.5"
+      "sha256": "6c82ecb6d3ec0fdcb95f7888314ae961077031c05fb6977ed0f27dab5433f17b",
+      "source": "https://crates.io/api/v1/crates/socket2/0.6.7/download",
+      "version": "0.6.7"
     },
     {
       "license": "MIT OR Apache-2.0",
@@ -1600,9 +1593,9 @@
     {
       "license": "MIT",
       "name": "tokio",
-      "sha256": "b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3",
-      "source": "https://crates.io/api/v1/crates/tokio/1.54.1/download",
-      "version": "1.54.1"
+      "sha256": "f7702d3d4e86c25d85d951165f46c3ca888d603a63ed730268bec62f60d67312",
+      "source": "https://crates.io/api/v1/crates/tokio/1.54.2/download",
+      "version": "1.54.2"
     },
     {
       "license": "MIT",
@@ -1649,16 +1642,16 @@
     {
       "license": "MIT",
       "name": "tracing",
-      "sha256": "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100",
-      "source": "https://crates.io/api/v1/crates/tracing/0.1.44/download",
-      "version": "0.1.44"
+      "sha256": "9261c4c33832b1ab2d4467efefbcb48b616461db0bc85dbbb398ef8058d71e77",
+      "source": "https://crates.io/api/v1/crates/tracing/0.1.45/download",
+      "version": "0.1.45"
     },
     {
       "license": "MIT",
       "name": "tracing-core",
-      "sha256": "db97caf9d906fbde555dd62fa95ddba9eecfd14cb388e4f491a66d74cd5fb79a",
-      "source": "https://crates.io/api/v1/crates/tracing-core/0.1.36/download",
-      "version": "0.1.36"
+      "sha256": "35ce68ad442924d0ecb5b35745e9f6c4acff2825ebb76cfccafacef9eed5315f",
+      "source": "https://crates.io/api/v1/crates/tracing-core/0.1.37/download",
+      "version": "0.1.37"
     },
     {
       "license": "MIT",
@@ -1838,9 +1831,9 @@
     {
       "license": "Zlib OR Apache-2.0 OR MIT",
       "name": "wide",
-      "sha256": "d920ac99c3c8edce110cb8d07dbb324d6d026011dce85b1e9355b70f0adacc4f",
-      "source": "https://crates.io/api/v1/crates/wide/1.7.1/download",
-      "version": "1.7.1"
+      "sha256": "bbd369bff78f02972ae98b7c4f78e737b626266f55d779fb1e40e91babb72a09",
+      "source": "https://crates.io/api/v1/crates/wide/1.8.0/download",
+      "version": "1.8.0"
     },
     {
       "license": "MIT/Apache-2.0",

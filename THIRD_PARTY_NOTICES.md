@@ -20,7 +20,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | anyhow | 1.0.105 | MIT OR Apache-2.0 |
 | arraydeque | 0.5.1 | MIT OR Apache-2.0 |
 | atomic-waker | 1.1.2 | Apache-2.0 OR MIT |
-| autocfg | 1.5.1 | Apache-2.0 OR MIT |
+| autocfg | 1.5.2 | Apache-2.0 OR MIT |
 | base64 | 0.22.1 | MIT OR Apache-2.0 |
 | base64 | 0.23.1 | MIT OR Apache-2.0 |
 | base64-simd | 0.8.0 | MIT |
@@ -34,7 +34,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | byteorder-lite | 0.1.0 | Unlicense OR MIT |
 | bytes | 1.12.2 | MIT |
 | castaway | 0.2.4 | MIT |
-| cc | 1.13.0 | MIT OR Apache-2.0 |
+| cc | 1.14.0 | MIT OR Apache-2.0 |
 | cfg-if | 1.0.5 | MIT OR Apache-2.0 |
 | clap | 4.6.10 | MIT OR Apache-2.0 |
 | clap_builder | 4.6.10 | MIT OR Apache-2.0 |
@@ -68,7 +68,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | errno | 0.3.15 | MIT OR Apache-2.0 |
 | fastrand | 2.5.0 | Apache-2.0 OR MIT |
 | fdeflate | 0.3.7 | MIT OR Apache-2.0 |
-| find-msvc-tools | 0.1.17 | MIT OR Apache-2.0 |
+| find-msvc-tools | 0.1.18 | MIT OR Apache-2.0 |
 | flate2 | 1.1.11 | MIT OR Apache-2.0 |
 | foldhash | 0.2.0 | Zlib |
 | form_urlencoded | 1.2.3 | MIT OR Apache-2.0 |
@@ -90,7 +90,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | httparse | 1.10.1 | MIT OR Apache-2.0 |
 | hyper | 1.13.1 | MIT |
 | hyper-rustls | 0.27.10 | Apache-2.0 OR ISC OR MIT |
-| hyper-util | 0.1.21 | MIT |
+| hyper-util | 0.1.22 | MIT |
 | icu_collections | 2.4.0 | Unicode-3.0 |
 | icu_locale_core | 2.4.0 | Unicode-3.0 |
 | icu_normalizer | 2.4.0 | Unicode-3.0 |
@@ -127,8 +127,8 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | memchr | 2.8.4 | Unlicense OR MIT |
 | miniz_oxide | 0.8.9 | MIT OR Zlib OR Apache-2.0 |
 | miniz_oxide | 0.9.1 | MIT OR Zlib OR Apache-2.0 |
-| mio | 1.2.5 | MIT |
-| moxcms | 0.8.1 | BSD-3-Clause OR Apache-2.0 |
+| mio | 1.2.6 | MIT |
+| moxcms | 0.8.2 | BSD-3-Clause OR Apache-2.0 |
 | multiversion_no_op | 1.0.0 | Apache-2.0 OR MIT |
 | num-traits | 0.2.19 | MIT OR Apache-2.0 |
 | once_cell | 1.21.4 | MIT OR Apache-2.0 |
@@ -148,14 +148,14 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | ppv-lite86 | 0.2.21 | MIT OR Apache-2.0 |
 | proc-macro2 | 1.0.107 | MIT OR Apache-2.0 |
 | pulldown-cmark | 0.13.6 | MIT |
-| pxfm | 0.1.30 | BSD-3-Clause OR Apache-2.0 |
+| pxfm | 0.2.2 | BSD-3-Clause OR Apache-2.0 |
 | quantette | 0.6.0 | MIT OR Apache-2.0 |
 | quick-error | 2.0.1 | MIT OR Apache-2.0 |
 | quote | 1.0.47 | MIT OR Apache-2.0 |
 | r-efi | 7.2.0 | MIT OR Apache-2.0 OR LGPL-2.1-or-later |
 | radium | 0.7.0 | MIT |
 | rand | 0.8.8 | MIT OR Apache-2.0 |
-| rand | 0.10.4 | MIT OR Apache-2.0 |
+| rand | 0.10.5 | MIT OR Apache-2.0 |
 | rand_chacha | 0.3.1 | MIT OR Apache-2.0 |
 | rand_core | 0.6.4 | MIT OR Apache-2.0 |
 | rand_core | 0.10.1 | MIT OR Apache-2.0 |
@@ -177,12 +177,11 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | rustc_version | 0.4.1 | MIT OR Apache-2.0 |
 | rustix | 0.38.44 | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT |
 | rustix | 1.1.6 | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT |
-| rustls | 0.23.48 | Apache-2.0 OR ISC OR MIT |
+| rustls | 0.23.49 | Apache-2.0 OR ISC OR MIT |
 | rustls-pki-types | 1.16.0 | MIT OR Apache-2.0 |
 | rustls-webpki | 0.103.17 | ISC |
 | rustversion | 1.0.23 | MIT OR Apache-2.0 |
 | ryu | 1.0.23 | Apache-2.0 OR BSL-1.0 |
-| safe_arch | 1.2.0 | Zlib OR Apache-2.0 OR MIT |
 | scopeguard | 1.2.0 | MIT OR Apache-2.0 |
 | self_cell | 1.3.0 | Apache-2.0 OR GPL-2.0-only |
 | semver | 1.0.28 | MIT OR Apache-2.0 |
@@ -201,7 +200,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | simdutf8 | 0.1.5 | MIT OR Apache-2.0 |
 | slab | 0.4.12 | MIT |
 | smallvec | 1.16.6 | MIT OR Apache-2.0 |
-| socket2 | 0.6.5 | MIT OR Apache-2.0 |
+| socket2 | 0.6.7 | MIT OR Apache-2.0 |
 | stable_deref_trait | 1.2.1 | MIT OR Apache-2.0 |
 | static_assertions | 1.1.0 | MIT OR Apache-2.0 |
 | strsim | 0.11.1 | MIT |
@@ -219,15 +218,15 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | thiserror-impl | 1.0.69 | MIT OR Apache-2.0 |
 | thiserror-impl | 2.0.21 | MIT OR Apache-2.0 |
 | tinystr | 0.8.5 | Unicode-3.0 |
-| tokio | 1.54.1 | MIT |
+| tokio | 1.54.2 | MIT |
 | tokio-macros | 2.7.2 | MIT |
 | tokio-rustls | 0.26.6 | MIT OR Apache-2.0 |
 | tower | 0.5.3 | MIT |
 | tower-http | 0.6.11 | MIT |
 | tower-layer | 0.3.3 | MIT |
 | tower-service | 0.3.3 | MIT |
-| tracing | 0.1.44 | MIT |
-| tracing-core | 0.1.36 | MIT |
+| tracing | 0.1.45 | MIT |
+| tracing-core | 0.1.37 | MIT |
 | try-lock | 0.2.5 | MIT |
 | typenum | 1.20.1 | MIT OR Apache-2.0 |
 | unicase | 2.10.0 | MIT OR Apache-2.0 |
@@ -252,7 +251,7 @@ Exact package sources/checksums are recorded in THIRD_PARTY_SOURCES.json. For an
 | web-sys | 0.3.107 | MIT OR Apache-2.0 |
 | webpki-roots | 1.0.12 | CDLA-Permissive-2.0 |
 | weezl | 0.1.12 | MIT OR Apache-2.0 |
-| wide | 1.7.1 | Zlib OR Apache-2.0 OR MIT |
+| wide | 1.8.0 | Zlib OR Apache-2.0 OR MIT |
 | winapi | 0.3.9 | MIT OR Apache-2.0 |
 | winapi-i686-pc-windows-gnu | 0.4.0 | MIT OR Apache-2.0 |
 | winapi-x86_64-pc-windows-gnu | 0.4.0 | MIT OR Apache-2.0 |
@@ -578,8 +577,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ### Apache License 2.0
 
 Used by:
-- moxcms 0.8.1
-- pxfm 0.1.30
+- moxcms 0.8.2
+- pxfm 0.2.2
 
 ```text
                                  Apache License
@@ -2304,11 +2303,11 @@ DEALINGS IN THE SOFTWARE.
 ### MIT License
 
 Used by:
-- cc 1.13.0
+- cc 1.14.0
 - cfg-if 1.0.5
-- find-msvc-tools 0.1.17
+- find-msvc-tools 0.1.18
 - js-sys 0.3.107
-- socket2 0.6.5
+- socket2 0.6.7
 - wasm-bindgen-futures 0.4.80
 - wasm-bindgen-macro-support 0.2.130
 - wasm-bindgen-macro 0.2.130
@@ -2348,7 +2347,7 @@ DEALINGS IN THE SOFTWARE.
 ### MIT License
 
 Used by:
-- mio 1.2.5
+- mio 1.2.6
 
 ```text
 Copyright (c) 2014 Carl Lerche and other MIO contributors
@@ -2939,7 +2938,7 @@ DEALINGS IN THE SOFTWARE.
 
 Used by:
 - hyper-rustls 0.27.10
-- rustls 0.23.48
+- rustls 0.23.49
 
 ```text
 Copyright (c) 2016 Joseph Birr-Pixton <jpixton@gmail.com>
@@ -3445,7 +3444,7 @@ DEALINGS IN THE SOFTWARE.
 ### MIT License
 
 Used by:
-- autocfg 1.5.1
+- autocfg 1.5.2
 
 ```text
 Copyright (c) 2018 Josh Stone
@@ -3936,8 +3935,8 @@ DEALINGS IN THE SOFTWARE.
 ### MIT License
 
 Used by:
-- tracing-core 0.1.36
-- tracing 0.1.44
+- tracing-core 0.1.37
+- tracing 0.1.45
 
 ```text
 Copyright (c) 2019 Tokio Contributors
@@ -4240,7 +4239,7 @@ DEALINGS IN THE SOFTWARE.
 ### MIT License
 
 Used by:
-- hyper-util 0.1.21
+- hyper-util 0.1.22
 
 ```text
 Copyright (c) 2023-2025 Sean McArthur
@@ -4408,7 +4407,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ### MIT License
 
 Used by:
-- rand 0.10.4
+- rand 0.10.5
 - rand 0.8.8
 - rand_chacha 0.3.1
 - rand_core 0.6.4
@@ -4811,7 +4810,7 @@ SOFTWARE.
 ### MIT License
 
 Used by:
-- wide 1.7.1
+- wide 1.8.0
 
 ```text
 MIT License
@@ -4990,24 +4989,6 @@ SOFTWARE.
 ### MIT License
 
 Used by:
-- safe_arch 1.2.0
-
-```text
-MIT License
-
-Copyright (c) 2023 Daniel "Lokathor" Gee.
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice (including the next paragraph) shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-```
-
-### MIT License
-
-Used by:
 - line-clipping 0.3.8
 
 ```text
@@ -5154,7 +5135,7 @@ USE OR OTHER DEALINGS IN THE SOFTWARE.
 ### MIT License
 
 Used by:
-- tokio 1.54.1
+- tokio 1.54.2
 
 ```text
 MIT License
@@ -5562,7 +5543,7 @@ THE SOFTWARE.
 ### MIT License
 
 Used by:
-- tracing-core 0.1.36
+- tracing-core 0.1.37
 
 ```text
 The MIT License (MIT)
